@@ -2,110 +2,111 @@ The cut command in UNIX is a command for cutting out the sections from each line
 
 Syntax:
 
-`cut OPTION... [FILE]...`  ********************
+> **cut OPTION... [FILE]...**
 
 Let us consider two files having name state.txt and capital.txt contains 5 names of the Indian states and capitals respectively.
 
-`$ cat state.txt                                `  
-`Andhra Pradesh                                 `  
-`Arunachal Pradesh                              `  
-`Assam                                          `  
-`Bihar                                          `  
-`Chhattisgarh                                   `  
+> **$ cat state.txt**  
+`Andhra Pradesh`  
+`Arunachal Pradesh`  
+`Assam`   
+`Bihar`   
+`Chhattisgarh`    
 `Without any option specified it displays error.`  
-
-
-`$ cut state.txt`  
+   
+>**$ cut state.txt**  
 `cut: you must specify a list of bytes, characters, or fields`  
 `Try 'cut --help' for more information.`  
 
 **Options and their Description with examples:**
 
-1. -b(byte): To extract the specific bytes, you need to follow -b option with the list of byte numbers separated by comma. Range of bytes can also be specified using the hyphen(-). It is necessary to specify list of byte numbers otherwise it gives error. Tabs and backspaces are treated like as a character of 1 byte.
+1. **-b(byte)**: To extract the specific bytes, you need to follow -b option with the list of byte numbers separated by comma. Range of bytes can also be specified using the hyphen(-). It is necessary to specify list of byte numbers otherwise it gives error. Tabs and backspaces are treated like as a character of 1 byte.
 
-List without ranges
-`$ cut -b 1,2,3 state.txt`  
+List without ranges  
+> **$ cut -b 1,2,3 state.txt**  
 `And`   
 `Aru`  
 `Ass`  
 `Bih`  
 `Chh`  
 
-List with ranges
-`$ cut -b 1-3,5-7 state.txt`  
+List with ranges  
+> **$ cut -b 1-3,5-7 state.txt**  
 `Andra`  
 `Aruach`  
 `Assm`   
 `Bihr`  
 `Chhtti`  
 
-It uses a special form for selecting bytes from beginning upto the end of the line:
+It uses a special form for selecting bytes from beginning upto the end of the line:  
 
-In this, 1- indicate from 1st byte to end byte of a line
-$ cut -b 1- state.txt
-Andhra Pradesh
-Arunachal Pradesh
-Assam
-Bihar
-Chhattisgarh
+In this, 1- indicate from 1st byte to end byte of a line  
+> **$ cut -b 1- state.txt**  
+`Andhra Pradesh`  
+`Arunachal Pradesh`  
+`Assam`  
+`Bihar`  
+`Chhattisgarh`  
 
 In this, -3 indicate from 1st byte to 3rd byte of a line
-$ cut -b -3 state.txt
-And
-Aru
-Ass
-Bih
-Chh
-2. -c (column): To cut by character use the -c option. This selects the characters given to the -c option. This can be a list of numbers separated comma or a range of numbers separated by hyphen(-). Tabs and backspaces are treated as a character. It is necessary to specify list of character numbers otherwise it gives error with this option.
+> **$ cut -b -3 state.txt**  
+`And`  
+`Aru`  
+`Ass`  
+`Bih`  
+`Chh`  
+  
+  
+2. **-c (column)**: To cut by character use the -c option. This selects the characters given to the -c option. This can be a list of numbers separated comma or a range of numbers separated by hyphen(-). Tabs and backspaces are treated as a character. It is necessary to specify list of character numbers otherwise it gives error with this option.
 
 Syntax:
 
-$cut -c [(k)-(n)/(k),(n)/(n)] filename
-Here,k denotes the starting position of the character and n denotes the ending position of the character in each line, if k and n are separated by “-” otherwise they are only the position of character in each line from the file taken as an input.
+> **$cut -c [(k)-(n)/(k),(n)/(n)] filename**
+Here, k denotes the starting position of the character and n denotes the ending position of the character in each line, if k and n are separated by “-” otherwise they are only the position of character in each line from the file taken as an input.
 
-$ cut -c 2,5,7 state.txt
-nr
-rah
-sm
-ir
-hti
+> **$ cut -c 2,5,7 state.txt**  
+`nr`  
+`rah`  
+`sm`  
+`ir`  
+`hti`  
 Above cut command prints second, fifth and seventh character from each line of the file.
 
-$ cut -c 1-7 state.txt
-Andhra
-Arunach
-Assam
-Bihar
-Chhatti
+> **$ cut -c 1-7 state.txt**  
+`Andhra`  
+`Arunach`  
+`Assam`  
+`Bihar`  
+`Chhatti`  
 Above cut command prints first seven characters of each line from the file.
 
 Cut uses a special form for selecting characters from beginning upto the end of the line:
 
-$ cut -c 1- state.txt
-Andhra Pradesh
-Arunachal Pradesh
-Assam
-Bihar
-Chhattisgarh
-
+> **$ cut -c 1- state.txt**  
+`Andhra Pradesh`  
+`Arunachal Pradesh`  
+`Assam`  
+`Bihar`  
+`Chhattisgarh`  
 Above command prints starting from first character to end. Here in command only starting
 position is specified and the ending position is omitted.
 
-$ cut -c -5 state.txt
-Andhr
-Aruna
-Assam
-Bihar
-Chhat
-
+> **$ cut -c -5 state.txt**  
+`Andhr`  
+`Aruna`  
+`Assam`   
+`Bihar`  
+`Chhat`  
 Above command prints starting position to the fifth character. Here the starting position
 is omitted and the ending position is specified.
-3. -f (field): -c option is useful for fixed-length lines. Most unix files doesn’t have fixed-length lines. To extract the useful information you need to cut by fields rather than columns. List of the fields number specified must be separated by comma. Ranges are not described with -f option. cut uses tab as a default field delimiter but can also work with other delimiter by using -d option.
+  
+  
+3. **-f (field)**: -c option is useful for fixed-length lines. Most unix files doesn’t have fixed-length lines. To extract the useful information you need to cut by fields rather than columns. List of the fields number specified must be separated by comma. Ranges are not described with -f option. cut uses tab as a default field delimiter but can also work with other delimiter by using -d option.
 Note: Space is not considered as delimiter in UNIX.
 
 Syntax:
 
-$cut -d "delimiter" -f (field number) file.txt
+> **$cut -d "delimiter" -f (field number) file.txt**
 Like in the file state.txt fields are separated by space if -d option is not used then it prints whole line:
 
 $ cut -f 1 state.txt
