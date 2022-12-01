@@ -1,9 +1,12 @@
 ### Linux
-* [GRUB](https://github.com/bram5el/doc/wiki/GRUB)
-* [Network](https://github.com/bram5el/doc/wiki/)
-* [Backup](https://github.com/bram5el/doc/wiki/)
-* [Textout processing](https://github.com/bram5el/doc/wiki/Textout-processing)
-* [Logging and Analysis](https://github.com/bram5el/doc/wiki/Logging-and-Analysis)
+* [[GRUB|GRUB]]
+* [[Network|]]
+* [[Backup|]]
+* [[Textout processing|Textout-processing]]
+* [[Logging and Analysis|Logging-and-Analysis]]
+* [[Security|Security]]
 
 ### Development
 ### Windows
+
+* [[|]]
