@@ -28,6 +28,29 @@ grub> boot
 Вторая строка указывает GRUB расположение ядра, которое вы хотите использовать. Начните вводить /boot/vmli, а затем используйте завершение табуляции для заполнения остальных строк. Введите root=/dev/sdX, чтобы задать расположение корневой файловой системы. Да, это кажется излишним, но если вы это пропустите, то получите панику ядра. Как узнать правильный раздел? hd0,1 = /dev/sda1. hd1,1 = /dev/sdb1. hd3,2 = /dev/sdd2. Думаю, вы можете экстраполировать остальное.  
 Третья строка задает файл initrd, который должен иметь тот же номер версии, что и ядро.  
 
+### Making Permanent Repairs  
+When you have successfully booted your system, run these commands to fix GRUB permanently:  
+
+> \# update-grub  
+`Generating grub configuration file ...`  
+`Found background: /usr/share/images/grub/Apollo_17_The_Last_Moon_Shot_Edit1.tga`  
+`Found background image: /usr/share/images/grub/Apollo_17_The_Last_Moon_Shot_Edit1.tga`  
+`Found linux image: /boot/vmlinuz-3.13.0-29-generic`  
+`Found initrd image: /boot/initrd.img-3.13.0-29-generic`  
+`Found linux image: /boot/vmlinuz-3.13.0-27-generic`  
+`Found initrd image: /boot/initrd.img-3.13.0-27-generic`  
+`Found linux image: /boot/vmlinuz-3.13.0-24-generic`  
+`Found initrd image: /boot/initrd.img-3.13.0-24-generic`  
+`Found memtest86+ image: /boot/memtest86+.elf`  
+`Found memtest86+ image: /boot/memtest86+.bin`  
+`done`
+
+> \# grub-install /dev/sda  
+`Installing for i386-pc platform.`  
+`Installation finished. No error reported.`  
+
+When you run grub-install remember you’re installing it to the boot sector of your hard drive and not to a partition, so do not use a partition number like /dev/sda1.
+
 ## Список команд в текущей конфигурации  
 > grub> set pager=1  
 grub> set root=(hd1,2)  
