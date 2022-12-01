@@ -2,40 +2,43 @@ The cut command in UNIX is a command for cutting out the sections from each line
 
 Syntax:
 
-cut OPTION... [FILE]...
+`cut OPTION... [FILE]...`  ********************
+
 Let us consider two files having name state.txt and capital.txt contains 5 names of the Indian states and capitals respectively.
 
-$ cat state.txt
-Andhra Pradesh
-Arunachal Pradesh
-Assam
-Bihar
-Chhattisgarh
-Without any option specified it displays error.
+`$ cat state.txt                                `  
+`Andhra Pradesh                                 `  
+`Arunachal Pradesh                              `  
+`Assam                                          `  
+`Bihar                                          `  
+`Chhattisgarh                                   `  
+`Without any option specified it displays error.`  
 
 
-$ cut state.txt
-cut: you must specify a list of bytes, characters, or fields
-Try 'cut --help' for more information.
-Options and their Description with examples:
+`$ cut state.txt`  
+`cut: you must specify a list of bytes, characters, or fields`  
+`Try 'cut --help' for more information.`  
+
+**Options and their Description with examples:**
 
 1. -b(byte): To extract the specific bytes, you need to follow -b option with the list of byte numbers separated by comma. Range of bytes can also be specified using the hyphen(-). It is necessary to specify list of byte numbers otherwise it gives error. Tabs and backspaces are treated like as a character of 1 byte.
 
 List without ranges
-$ cut -b 1,2,3 state.txt
-And
-Aru
-Ass
-Bih
-Chh
+`$ cut -b 1,2,3 state.txt`  
+`And`   
+`Aru`  
+`Ass`  
+`Bih`  
+`Chh`  
 
 List with ranges
-$ cut -b 1-3,5-7 state.txt
-Andra
-Aruach
-Assm
-Bihr
-Chhtti
+`$ cut -b 1-3,5-7 state.txt`  
+`Andra`  
+`Aruach`  
+`Assm`   
+`Bihr`  
+`Chhtti`  
+
 It uses a special form for selecting bytes from beginning upto the end of the line:
 
 In this, 1- indicate from 1st byte to end byte of a line
@@ -184,4 +187,4 @@ Arunachal
 Assam
 Thanks Saloni Gupta for providing more examples.
 
-origin https://www.geeksforgeeks.org/cut-command-linux-examples/
+origin: https://www.geeksforgeeks.org/cut-command-linux-examples/
