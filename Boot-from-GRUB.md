@@ -30,7 +30,7 @@ grub> boot
 
 ## Список команд в текущей конфигурации  
 > grub> set pager=1  
-set root=(hd1,2)  
+grub> set root=(hd1,2)  
 grub> linux /boot/vmlinuz-4.19.0-22-amd64 root=/dev/sdb2  
 grub> initrd /boot/initrd.img-4.19.0-22-amd64  
 grub> boot 
