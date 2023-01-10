@@ -1,10 +1,10 @@
 ## Create backup
-####  Command create tar.gz archive of root directory without exclude files specified in backup-exclude.txt with current date in name of archive
+**Command create tar.gz archive of root directory without exclude files specified in backup-exclude.txt with current date in name of archive**
 
     tar -cvpPzf /`printf "%(%F)T\n" $EPOCHSECONDS`-backup.tar.gz --exclude-from /home/dummy/backup-exclude.txt /
 
 
-#### Sample list of excluded fliles
+**Sample list of excluded fliles**
 
     /backup.tar.gz
     /proc
@@ -36,7 +36,7 @@ Allow the restoration the time it needs to complete. Once extraction is complete
 
     mkdir /proc /sys /mnt /media 
 
-#### Restoring GRUB
+** Restoring GRUB**
 
 For the system to boot, you will need to restore grub. To do this, you will need to reconfigure it in a chroot:
 
