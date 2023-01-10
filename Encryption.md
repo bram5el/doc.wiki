@@ -57,3 +57,76 @@ If you do not need the private key on your server then you can create the key-pa
 		5296EB83E2DE759654EDA8E5A7F44248C3A03D78
 	uid                      bbserver (bbserver gpg key) <bbserver@example.com>
 	sub   rsa4096 2018-05-18 [E]
+
+To List installed public keys
+
+	~# gpg --list-keys    
+
+To List installed private keys
+
+	~# gpg --list-secret-keys
+
+Output
+
+	sammy@bbserver:~$ gpg --list-keys
+	/home/sammy/.gnupg/pubring.kbx
+	------------------------------
+	pub   rsa4096 2018-05-18 [SC]
+	     5296EB83E2DE759654EDA8E5A7F44248C3A03D78
+	uid           [ unknown] bbserver (bbserver gpg key) <bbserver@example.com>
+	sub   rsa4096 2018-05-18 [E]
+
+It is a good idea to copy the ID / Fingerprint into you password manager as well
+
+### Export your private key for backup
+
+	~# gpg --export-secret-keys -a 5296EB83E2DE759654EDA8E5A7F44248C3A03D78 > bbserver.asc
+
+To display your private key to copy and paste into your password manager
+
+	~# cat bbserver.asc
+
+_Once your done copying your private key into your password manager it is a good idea to delete the output of the private key for security reasons._
+
+	~# rm bbserver.asc
+
+Don't forget to put the password you choose for the private key in your password manager as well.
+
+### Encript
+
+	gpg --encrypt --recipient 'bbserver' backup.tar.gz
+
+### Decryption
+
+On the machine or account that you want to decrypt you must import the secret key into that account.
+
+	gpg --import bbserver.asc
+
+Output
+	gpg: created directory `/home/mobaxterm/.gnupg'
+	gpg: a new configuration file `/home/mobaxterm/.gnupg/gpg.conf' was created
+	gpg: NOTE: The settings in `/home/mobaxterm/.gnupg/gpg.conf' are not yet effective on this startup
+	gpg: a key table was created for `/home/mobaxterm/.gnupg/secring.gpg'
+	gpg: a key table `/home/mobaxterm/.gnupg/pubring.gpg' was created
+	gpg: key E1CC82E2: secret key imported
+	gpg: /home/mobaxterm/.gnupg/trustdb.gpg: trust table created
+	gpg: key E1CC82E2: the "bbserver" public key was imported
+	gpg: total processed: 1
+	gpg: imported: 1 (RSA: 1)
+	gpg: secret keys read out: 1
+	gpg: secret keys imported: 1 1
+
+Now you can decrypt encripted file. You will be prompted for your password that was created with the key pair as shown above.
+
+	gpg --decrypt --output backup.tar.gz backup.tar.gz.gpg
+
+	A passphrase is required to access the user's secret key: "bbserver (bbserver gpg key) <bbserver@example.com>"
+	3072-bit RSA key, ID 64736CB5, generated 2023-01-09 (master key ID E1CC82E2)
+
+	Enter the passphrase:
+
+	gpg: encrypted with a 3072-bit RSA key with ID 64736CB5, generated on 2023-01-09
+		"bbserver (bbserver gpg key) <bbserver@example.com>"
+
+
+
