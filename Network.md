@@ -1,1 +1,1 @@
-#### [[LiveCD Instal SSH Server]]
+## [[LiveCD Instal SSH Server]]
