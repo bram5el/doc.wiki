@@ -5,27 +5,19 @@
 
 #### Sample list of excluded fliles
 
-`/backup.tar.gz
+    /backup.tar.gz
+    /proc
+    /tmp
+    /mnt
+    /dev
+    /sys
+    /run
+    /media
+    /var/log
+    /var/cache/apt/archives
+    /usr/src/linux-headers*
+    /var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Media/localhost/
+    /home/*/.cache
+    "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Media/localhost/*"
+    /var/lib/plexmediaserver/Library/Application\ Support/Plex\ Media\ Server/Media/localhost/*
 
-/proc
-
-/tmp
-
-/mnt
-
-/dev
-
-/sys
-
-/run
-
-/media
-
-/var/log
-/var/cache/apt/archives
-/usr/src/linux-headers*
-/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Media/localhost/
-/home/*/.cache
-"/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Media/localhost/*"
-/var/lib/plexmediaserver/Library/Application\ Support/Plex\ Media\ Server/Media/localhost/*
-`
