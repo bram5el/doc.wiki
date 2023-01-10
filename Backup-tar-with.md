@@ -43,5 +43,13 @@ For the system to boot, you will need to restore grub. To do this, you will need
     for f in dev dev/pts proc ; do mount --bind /$f /media/whatever/$f ; done
     chroot /media/whatever
     dpkg-reconfigure grub-pc
+    
+    mkdir /mnt/chrootdir
+    mount /dev/sda1 /mnt/chrootdir
+    for dir in proc dev sys etc bin sbin var usr lib lib64 tmp; do
+    mkdir /mnt/chrootdir/$dir && mount --bind /$dir /mnt/chrootdir/$dir; done
+    chroot /mnt/chrootdir
+    grub-install /dev/sda # May not be required
+    update-grub2
 
 You will get a menu asking you what drive(s) grub should be installed on. Choose whatever drive(s) the computer will be booting from.
