@@ -1,4 +1,4 @@
-#### Create a GPG private/public key-pair
+### Create a GPG private/public key-pair
 
 You will need to create a key pair if you have not done so already.
 
@@ -103,6 +103,7 @@ On the machine or account that you want to decrypt you must import the secret ke
 	gpg --import bbserver.asc
 
 Output
+
 	gpg: created directory `/home/mobaxterm/.gnupg'
 	gpg: a new configuration file `/home/mobaxterm/.gnupg/gpg.conf' was created
 	gpg: NOTE: The settings in `/home/mobaxterm/.gnupg/gpg.conf' are not yet effective on this startup
