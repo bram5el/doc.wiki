@@ -36,7 +36,7 @@ Allow the restoration the time it needs to complete. Once extraction is complete
 
     mkdir /proc /sys /mnt /media 
 
-** Restoring GRUB**
+**Restoring GRUB**
 
 For the system to boot, you will need to restore grub. To do this, you will need to reconfigure it in a chroot:
 
