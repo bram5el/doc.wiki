@@ -1,6 +1,6 @@
 ####  Command create tar.gz archive of root directory without exclude files specified in backup-exclude.txt with current date in name of archive
 
-    tar -cvpPzf /`printf "%(%F)T\n" $EPOCHSECONDS`-backup.tar.gz --exclude-from /home/dummy/backup-exclude.txt /`
+    tar -cvpPzf /`printf "%(%F)T\n" $EPOCHSECONDS`-backup.tar.gz --exclude-from /home/dummy/backup-exclude.txt /
 
 
 #### Sample list of excluded fliles
