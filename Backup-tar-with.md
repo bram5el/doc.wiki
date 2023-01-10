@@ -1,3 +1,4 @@
+## Create backup
 ####  Command create tar.gz archive of root directory without exclude files specified in backup-exclude.txt with current date in name of archive
 
     tar -cvpPzf /`printf "%(%F)T\n" $EPOCHSECONDS`-backup.tar.gz --exclude-from /home/dummy/backup-exclude.txt /
@@ -21,7 +22,7 @@
     "/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Media/localhost/*"
     /var/lib/plexmediaserver/Library/Application\ Support/Plex\ Media\ Server/Media/localhost/*
 
-#### Restoring backup
+## Restoring backup
 
     sudo tar -xvpzf /path/to/backup.tar.gz -C /media/whatever --numeric-owner
 
