@@ -56,7 +56,7 @@ Run parted tool and use resizepart command for reduce partition size.
 	parted /dev/sda
 	(parted) resizepart 1 16,1GB
 	
-## X11
+## [X Window System](https://ru.wikipedia.org/wiki/X_Window_System)
 
 ### Authorizing X Connections on the Server
 
