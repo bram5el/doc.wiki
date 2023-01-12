@@ -1,5 +1,5 @@
 ### Linux
-* [[GRUB|GRUB]]
+* [[Boot|Boot]]
 * [[Network|]]
 * [[Backup|]]
 * [[Textout processing|Textout-processing]]
