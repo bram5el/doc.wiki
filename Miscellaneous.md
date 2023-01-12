@@ -23,12 +23,12 @@ For reduce file system size used resize2fs. Pass new partition size in the param
 Use the `dumpe2fs -h /dev/sda1` command to find out the real size of the partition. The `-h` option makes `dumpe2fs` show super block info without a lot other unnecessary details. From the output, you need the **block count** count and **block size**.
 
     ...  
-    Block count:              **19506168**
+    Block count:              19506168
     Reserved block count:     975308  
     Free blocks:              13750966  
     Free inodes:              4263842  
     First block:              0  
-    Block size:               **4096**
+    Block size:               4096
     ...
 
 Multiplicating these values will give the partition size in bytes.
