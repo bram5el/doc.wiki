@@ -58,9 +58,19 @@ Run parted tool and use resizepart command for reduce partition size.
 	
 ## X11
 
-### X11-Forwarding in SSH as root or sudo user
+### Authorizing X Connections on the Server
+
+To enable X11 connections over SSH, you'll have to enable X11 forwarding on the remote server. This is done using the **/etc/ssh/sshd_config** file.
+
+	X11Forwarding yes
+
+You would have to open this file as the root user to edit it. Scroll down to the "X11Forwarding" option and change it to "yes" if it's not enabled already. To restart the SSH server, use the systemctl command:
+
+	sudo systemctl restart sshd
 
 Make sure you're already able to run graphical program via SSH X tunneling as normal user.
+
+### X11-Forwarding in SSH as root or sudo user
 
 Connect to SSH server with X11-Forwarding enabled.
 
