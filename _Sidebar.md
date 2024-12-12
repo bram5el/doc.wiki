@@ -1,3 +1,4 @@
+[[Home|]]
 ### Linux
 * [[Boot|Boot]]
 * [[Network|]]
