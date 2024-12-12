@@ -8,6 +8,14 @@
 * [[Logging and Analysis|Logging-and-Analysis]]
 * [[Security|Security]]
 * [[Miscellaneous|Miscellaneous]]
+  * [[Disk operation|Miscellaneous#disk-operation]]
+  * [[How to Extend LVM Partition with lvextend command in Linux|Miscellaneous#how-to-extend-lvm-partition-with-lvextend-command-in-linux]] 
+    * [[Reduce the file system size Ext4|Miscellaneous#reduce-the-file-system-size-ext4]] 
+    * [[Reduce the partition size Ext4|Miscellaneous#reduce-the-partition-size-ext4]] 
+  * [[X Window System|Miscellaneous#x-window-system]]
+    * [[Authorizing X Connections on the Server|Miscellaneous#authorizing-x-connections-on-the-server]]
+    * [[X11-Forwarding in SSH as root or sudo user|Miscellaneous#x11-forwarding-in-ssh-as-root-or-sudo-user]]
+
 
 ### Development
 ### Windows
