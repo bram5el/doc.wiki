@@ -26,6 +26,7 @@
 
 
 ### Development
+* [[Python|Python]]
 ### Windows
 
 * [[|]]
