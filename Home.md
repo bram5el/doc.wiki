@@ -6,7 +6,11 @@
   * [[Export packages|Export packages]]
 * [[Textout processing|Textout-processing]]
 * [[Logging and Analysis|Logging-and-Analysis]]
-* [[Security|Security]]
+* Security
+  * [[Test the security of my server|Test the security of my server]]
+  * [[Encryption|Encryption]]
+    * [How to Encrypt Files on Linux using GnuPG](https://amourspirit.github.io/mega_scripts/GnuPGEncryptandDecrypt.html)
+    * [Шифрование файлов и папок в Linux](https://losst.pro/shifrovanie-fajlov-i-papok-v-linux)
 * [[Miscellaneous|Miscellaneous]]
   * [[Disk operation|Miscellaneous#disk-operation]]
   * [[How to Extend LVM Partition with lvextend command in Linux|Miscellaneous#how-to-extend-lvm-partition-with-lvextend-command-in-linux]] 
