@@ -1,0 +1,1 @@
+[Самоучитель Python](https://pythonworld.ru/samouchitel-python)
