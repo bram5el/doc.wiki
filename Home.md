@@ -1,9 +1,16 @@
-# All links are located in side bar
-## All links are located in side bar
-### All links are located in side bar
-#### All links are located in side bar
-##### All links are located in side bar
-###### All links are located in side bar
+### Linux
+* [[Boot|Boot]]
+* [[Network|]]
+* [[Backup|]]
+* [[Textout processing|Textout-processing]]
+* [[Logging and Analysis|Logging-and-Analysis]]
+* [[Security|Security]]
+* [[Miscellaneous|Miscellaneous]]
+
+### Development
+### Windows
+
+* [[|]]
 
 wiki samples: [Snowplow](https://github.com/snowplow/snowplow/wiki),
 [Hystrix](https://github.com/Netflix/Hystrix/wiki)
