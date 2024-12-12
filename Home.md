@@ -1,7 +1,7 @@
 ### Linux
 * [[Boot|Boot]]
 * [[Network|]]
-* [[Backup|]]
+* Backup
   * [[Backup tar with|Backup tar with]]
   * [[Export packages|Export packages]]
 * [[Textout processing|Textout-processing]]
