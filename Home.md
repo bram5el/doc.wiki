@@ -1,9 +1,9 @@
 ### Linux
 * [[Boot|Boot]]
 * [[System|System]] 
-  * [[Linux Commands|Linux-Commands]]
-    * [[Jobs|Linux-Commands#Jobs]]
-    * [[Killing jobs|]Linux-Commands#Killing-jobs]]
+  * [[Linux Commands|System#linux-commands]]
+    * [[Jobs|System#Jobs]]
+    * [[Killing jobs|System#Killing-jobs]]
 * [[Network|]]
 * Backup
   * [[Backup tar with|Backup tar with]]
